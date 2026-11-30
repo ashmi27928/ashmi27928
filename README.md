@@ -3,7 +3,7 @@
 
 # Hey, I'm Ashmitha 👋
 
-### First-Year Computer Science Engineering Student
+###Computer Science Engineering Student
 
 *Learning, building, experimenting, and growing one project at a time.*
 
@@ -15,7 +15,7 @@
 
 ## About Me
 
-- 🎓 First-year B.Tech Computer Science Engineering student
+- 🎓 B.Tech Computer Science Engineering student
 - 💻 Interested in software development and engineering
 - 🌱 Currently strengthening my programming and problem-solving skills
 - 🚀 Enjoy building projects and exploring new technologies
