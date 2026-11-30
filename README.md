@@ -49,32 +49,6 @@ Currently building my skills, one project at a time.
 
 ---
 
-## 🚀 FEATURED PROJECTS
-
-<table>
-<tr>
-<td width="50%">
-
-### 🍜 CampusBite
-
-A campus food pre-ordering platform designed to reduce canteen waiting times and make food ordering easier.
-
-**Focus:** Web Development
-
-</td>
-<td width="50%">
-
-### 🚗 CampusRideShare
-
-A C programming project focused on campus ride-sharing functionality.
-
-**Focus:** C Programming
-
-</td>
-</tr>
-</table>
-
----
 
 ## 🎓 MY JOURNEY
 
