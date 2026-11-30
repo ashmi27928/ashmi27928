@@ -1,65 +1,113 @@
 
 <div align="center">
 
-# Hey, I'm Ashmitha 👋
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:12091f,50:5c174b,100:ed4b9b&height=200&section=header&text=ASHMITHA&fontSize=65&fontColor=ffd6ed&animation=fadeIn&fontAlignY=45&desc=BUILDING%20MY%20ENGINEERING%20JOURNEY&descAlignY=68&descSize=13" width="100%"/>
 
-###Computer Science Engineering Student
+### ✦ Computer Science Engineering Student ✦
 
-*Learning, building, experimenting, and growing one project at a time.*
+*Learning. Building. Experimenting. Growing.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashmi27928)
+[![GitHub](https://img.shields.io/badge/GitHub-ashmi27928-ec4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashmi27928)
 
 </div>
 
 ---
 
-## About Me
+## 🌸 ABOUT ME
 
-- 🎓 B.Tech Computer Science Engineering student
-- 💻 Interested in software development and engineering
-- 🌱 Currently strengthening my programming and problem-solving skills
-- 🚀 Enjoy building projects and exploring new technologies
-- 🤝 Interested in hackathons, collaboration, and learning from others
+```text
+Hey, I'm Ashmitha!
 
-## Tech Stack
+A B.Tech CSE student exploring
+the world of software development.
 
-**Languages**
+I enjoy turning ideas into projects,
+learning new technologies and solving problems.
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+Currently building my skills, one project at a time.
+```
 
-**Web Development**
+- 🎓 Computer Science Engineering
+- 💻 Interested in software development
+- 🌱 Currently learning and experimenting
+- 🚀 Building projects and exploring new ideas
+- ✨ Always curious about technology
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+---
 
-## Featured Projects
+## 💻 TECH STACK
 
-### CampusBite
-A campus food pre-ordering platform designed to make ordering easier and reduce waiting times at campus canteens.
+<div align="center">
 
-### CampusRideShare
+![C](https://img.shields.io/badge/C-18122B?style=for-the-badge&logo=c&logoColor=ec4899)
+![Python](https://img.shields.io/badge/Python-18122B?style=for-the-badge&logo=python&logoColor=ec4899)
+![HTML5](https://img.shields.io/badge/HTML5-18122B?style=for-the-badge&logo=html5&logoColor=ec4899)
+![CSS3](https://img.shields.io/badge/CSS3-18122B?style=for-the-badge&logo=css3&logoColor=ec4899)
+![JavaScript](https://img.shields.io/badge/JavaScript-18122B?style=for-the-badge&logo=javascript&logoColor=ec4899)
+
+</div>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%">
+
+### 🍜 CampusBite
+
+A campus food pre-ordering platform designed to reduce canteen waiting times and make food ordering easier.
+
+**Focus:** Web Development
+
+</td>
+<td width="50%">
+
+### 🚗 CampusRideShare
+
 A C programming project focused on campus ride-sharing functionality.
 
-*More projects and improvements coming soon.*
+**Focus:** C Programming
 
-## GitHub Statistics
+</td>
+</tr>
+</table>
+
+---
+
+## 🎓 MY JOURNEY
+
+**B.Tech — Computer Science Engineering**
+
+Currently pursuing my first year.
+
+Interested in exploring software engineering, programming, collaborative projects and hackathons.
+
+---
+
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ashmi27928&show_icons=true&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashmi27928&show_icons=true&theme=midnight-purple&hide_border=true&title_color=ec4899&icon_color=ec4899&text_color=e9d5ff&bg_color=0d0b18"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashmi27928&layout=compact&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashmi27928&layout=compact&theme=midnight-purple&hide_border=true&title_color=ec4899&text_color=e9d5ff&bg_color=0d0b18"/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=ashmi27928&theme=tokyonight&hide_border=true)
+<img width="90%" src="https://streak-stats.demolab.com?user=ashmi27928&theme=midnight-purple&hide_border=true&background=0D0B18&ring=EC4899&fire=EC4899&currStreakLabel=EC4899"/>
 
 </div>
 
 ---
 
+## 🌷 LET'S CONNECT
+
 <div align="center">
 
-*Building my skills, one commit at a time.*
+[![GitHub](https://img.shields.io/badge/GitHub-18122B?style=for-the-badge&logo=github&logoColor=ec4899)](https://github.com/ashmi27928)
+
+*Creating, learning and becoming a better engineer.*
+
+### BUILD ✦ LEARN ✦ GROW
 
 </div>
