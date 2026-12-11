@@ -61,23 +61,15 @@ A growing collection of experiments, projects, unfinished ideas and things that 
 
 ### 05 / `activity.log`
 
-<div align="center">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ashmi27928&bg_color=100D0D&color=E4D5C8&line=9B4B48&point=D6A39A&area=true&hide_border=true"
-  />
-</div>
+<p align="center">
+  <i>every commit leaves a trace.</i>
+</p>
 
-<div align="center">
-  <img
-    height="155"
-    src="https://github-readme-stats.vercel.app/api?username=ashmi27928&show_icons=true&hide_border=true&bg_color=100D0D&title_color=C27C73&text_color=E4D5C8&icon_color=9B4B48"
-  />
-  <img
-    height="155"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashmi27928&layout=compact&hide_border=true&bg_color=100D0D&title_color=C27C73&text_color=E4D5C8"
-  />
-</div>
+<p align="center">
+  <a href="https://github.com/ashmi27928?tab=overview">
+    <img src="https://img.shields.io/badge/VIEW-CONTRIBUTION%20HISTORY-8B3939?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ### 06 / `terminal`
 
