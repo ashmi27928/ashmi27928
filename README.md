@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/ashmi27928/ashmi27928/main/assets/banner.png"
+    src="https://raw.githubusercontent.com/ashmi27928/ashmi27928/main/assests/banner.png"
     width="100%"
     alt="Ashmi's engineering scrapbook banner"
   />
