@@ -1,7 +1,11 @@
  <!-- README.md -->
 
 <div align="center">
-  <img src="assets/banner.png" width="100%"/>
+  <img
+    src="https://raw.githubusercontent.com/ashmi27928/ashmi27928/main/assets/banner.png"
+    width="100%"
+    alt="Ashmi's engineering scrapbook banner"
+  />
 
   <br/>
 
@@ -41,29 +45,38 @@ Usually somewhere between figuring out how systems work, starting another experi
 
 ### 03 / `the_toolbox/`
 
-<p align="left">
+<div align="left">
   <img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,vscode,linux&theme=dark" />
-</p>
+</div>
 
 ### 04 / `the_archive/`
 
 A growing collection of experiments, projects, unfinished ideas and things that somehow worked.
 
-<p>
+<div align="left">
   <a href="https://github.com/ashmi27928?tab=repositories">
     <img src="https://img.shields.io/badge/OPEN%20THE%20ARCHIVE-ashmi27928-8B3939?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
+</div>
 
 ### 05 / `activity.log`
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ashmi27928&bg_color=100D0D&color=E4D5C8&line=9B4B48&point=D6A39A&area=true&hide_border=true" />
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=ashmi27928&bg_color=100D0D&color=E4D5C8&line=9B4B48&point=D6A39A&area=true&hide_border=true"
+  />
 </div>
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=ashmi27928&show_icons=true&hide_border=true&bg_color=100D0D&title_color=C27C73&text_color=E4D5C8&icon_color=9B4B48" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashmi27928&layout=compact&hide_border=true&bg_color=100D0D&title_color=C27C73&text_color=E4D5C8" />
+  <img
+    height="155"
+    src="https://github-readme-stats.vercel.app/api?username=ashmi27928&show_icons=true&hide_border=true&bg_color=100D0D&title_color=C27C73&text_color=E4D5C8&icon_color=9B4B48"
+  />
+  <img
+    height="155"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashmi27928&layout=compact&hide_border=true&bg_color=100D0D&title_color=C27C73&text_color=E4D5C8"
+  />
 </div>
 
 ### 06 / `terminal`
@@ -72,18 +85,4 @@ A growing collection of experiments, projects, unfinished ideas and things that 
 ashmi@github:~$ whoami
 student / builder / professional overthinker
 
-ashmi@github:~$ current_mission
-learn more. build better. repeat.
-
-ashmi@github:~$ uptime
-questionable
-
-ashmi@github:~$ _
-```
-
----
-
-<div align="center">
-  <p><i>still figuring things out. that's kind of the point.</i></p>
-  <sub>designed somewhere between a notebook margin and a terminal window.</sub>
-</div>
+ashmi@github:~$ current_m
