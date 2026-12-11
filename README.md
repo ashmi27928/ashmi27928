@@ -1,7 +1,7 @@
  <!-- README.md -->
 
 <div align="center">
-  <img src="assets/banner.png" width="100%" alt="Ashmi's engineering scrapbook banner" />
+  <img src="assets/banner.png" width="100%"/>
 
   <br/>
 
